@@ -5971,518 +5971,6 @@
     <category lang="tr">Çocuk</category>
     <icon src="https://gbzeottvsc29.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/30/220429371324e8800bd0.jpg" />
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220001800 +0000" channel="Baby Shark TV">
-    <title lang="en">Jungle Music Festival</title>
-    <desc lang="en">You can hear the sound of music in the jungle. Who could be playing? Enjoy an exciting music festival with jungle friends!</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/26317-28365/53898030-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220001800 +0000" stop="20261220003900 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Songs for Children</title>
-    <sub-title lang="en">Pinkfong Outer Space Adventure Songs</sub-title>
-    <desc lang="en">Let's explore together from the deep deep oceans to infinite galaxy!</desc>
-    <date>2017</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
-    <episode-num system="onscreen">S1 E10</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220003900 +0000" stop="20261220005800 +0000" channel="Baby Shark TV">
-    <title lang="en">Hide 'n Seek with Shark Family</title>
-    <desc lang="en">Oh? Where did Baby Shark and Shark Family go? Help Pinkfong to find all the Shark Family!</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2680-4728/5489363-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220005800 +0000" stop="20261220011600 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Halloween Songs</title>
-    <desc lang="en">Boo hoo! Let's celebrate Halloween! From zombies, ghosts, mummies, your favorite monsters are ALL HERE.</desc>
-    <date>2023</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/19897-21945/40749081-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220011600 +0000" stop="20261220020200 +0000" channel="Baby Shark TV">
-    <title lang="en">Dance Adventure</title>
-    <desc lang="en">Arrr-! Are you ready for a fun adventure? Come and let's sing and dance together! Arrr-!</desc>
-    <date>2022</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/6556-8604/13428157-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220020200 +0000" stop="20261220022100 +0000" channel="Baby Shark TV">
-    <title lang="en">The Way Bebefinn Learns</title>
-    <desc lang="en">Bebefinn~ Wake up! It's morning! What should we do when we wake up in the morning? Let's learn with Bebefinn!</desc>
-    <date>2022</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27723-29771/56776970-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220022100 +0000" stop="20261220025400 +0000" channel="Baby Shark TV">
-    <title lang="en">No No Shark, Yes Yes Shark</title>
-    <desc lang="en">Baby Shark and Thief Baby Shark, who avoided tasks like going to kindergarten, brushing teeth, or eating vegetables, suddenly changed their minds! What caused the change?</desc>
-    <date>2024</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27723-29771/56776971-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220025400 +0000" stop="20261220031500 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Super Rescue Team</title>
-    <desc lang="en">We Are The Pinkfong's Super Rescue Team! We solve all the problems in the town! Meet Roger the Police Car, Ready the Fire Truck, Forrest the Ambulance, Cloudia the Helicopter. Vroom Vroom, I am the Fire Truck Ready, dreaming of becoming a super-fire car! You're watching "Ready, the Fire Truck's Day", an educational and interactive Super Rescue Team series prepared to you by Pinkfong!</desc>
-    <date>2022</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/13218-15266/27072506-default_v3.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220031500 +0000" stop="20261220034800 +0000" channel="Baby Shark TV">
-    <title lang="en">Halloween Dance with Baby Shark</title>
-    <desc lang="en">HALLOWEEN SHARK DANCE! How well can you follow the Halloween Sharks dance?</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/3430-5478/7026636-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220034800 +0000" stop="20261220041900 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Police Game</title>
-    <desc lang="en">Join Police Officer Pinkfong and Ninimo to catch the naughty thief!</desc>
-    <date>2024</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27713-29761/56757095-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220041900 +0000" stop="20261220043900 +0000" channel="Baby Shark TV">
-    <title lang="en">Bebefinn</title>
-    <desc lang="en">Baby Finn Learns Something New Everyday with the Funn Family! Here comes another beautiful precious day of Finn, a Baby Shark lover just as our children, and his Family. Enjoy the daily life of the Bebefinn Family filled with joyful songs.</desc>
-    <date>2024</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/6556-8604/13428156-default_v1.jpg" />
-    <episode-num system="onscreen">S3 E3</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220043900 +0000" stop="20261220050200 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Chart Show</title>
-    <sub-title lang="en">The Very Spooky Castle</sub-title>
-    <desc lang="en">Gana Dapong has been captured in the creepy castle of horror! Can Pinkfong go past the skeleton and vampire and save Ganadafong? Solve the thrilling quiz with Pink Fong to save Gana Dapong!</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1424-3472/Pinkfong-Chart-Show-default_v1.jpg" />
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220050200 +0000" stop="20261220054000 +0000" channel="Baby Shark TV">
-    <title lang="en">Dance with Pinkfong</title>
-    <desc lang="en">You are watching "Dance with Pinkfong!", a super fun nursery rhyme created by Pinkfong. Everybody! Let's sing with Pinkfong.</desc>
-    <date>2019</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2300-4348/Dance-with-Pinkfong-default_v1.png" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220054000 +0000" stop="20261220061100 +0000" channel="Baby Shark TV">
-    <title lang="en">Storytime with Pinkfong and Animal Friends</title>
-    <desc lang="en">Shall we go out to meet our fun animal friends in the woods? Fun animal friends are waiting for us, including a pig with a cute twisty tail, a detective squirrel looking for acorns, and a rhinoceros jumping around! Let's all start together!</desc>
-    <date>2023</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/16577-18625/33951034-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220061100 +0000" stop="20261220063800 +0000" channel="Baby Shark TV">
-    <title lang="en">Bebefinn</title>
-    <desc lang="en">Baby Finn Learns Something New Everyday with the Funn Family! Here comes another beautiful precious day of Finn, a Baby Shark lover just as our children, and his Family. Enjoy the daily life of the Bebefinn Family filled with joyful songs.</desc>
-    <date>2024</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/6556-8604/13428156-default_v1.jpg" />
-    <episode-num system="onscreen">S3 E8</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220063800 +0000" stop="20261220065900 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Dinolings</title>
-    <desc lang="en">Pinkfong Dinolings is back for Season 2 with a brand-new friend, Anca! A colorful new adventure begins as our rainbow-themed little dinos welcome their new buddy. Get ready for a wild and wacky ride as they try to put a bell on the fierce Carnotaurus’s horn and chase after a runaway dino egg! What exciting fun awaits the Dinolings tomorrow? Let’s find out!</desc>
-    <date>2026</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27750-29798/56832692-default_v1.jpg" />
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <rating system="US">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261220065900 +0000" stop="20261220071900 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Dinolings</title>
-    <desc lang="en">Pinkfong Dinolings is back for Season 2 with a brand-new friend, Anca! A colorful new adventure begins as our rainbow-themed little dinos welcome their new buddy. Get ready for a wild and wacky ride as they try to put a bell on the fierce Carnotaurus’s horn and chase after a runaway dino egg! What exciting fun awaits the Dinolings tomorrow? Let’s find out!</desc>
-    <date>2026</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27750-29798/56832692-default_v1.jpg" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <rating system="US">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261220071900 +0000" stop="20261220074000 +0000" channel="Baby Shark TV">
-    <title lang="en">Baby Shark Hospital Play</title>
-    <desc lang="en">Welcome to Baby Shark Hospital, where Dr. Baby Shark will take care of you!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/13218-15266/27072508-default_v1.jpg" />
-    <episode-num system="onscreen">S3 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220074000 +0000" stop="20261220080200 +0000" channel="Baby Shark TV">
-    <title lang="en">Baby Shark's Job Adventures</title>
-    <desc lang="en">Baby Shark is trying on all kinds of cool jobs! But watch out—the mischievous Dr. Octopus is trying to ruin the fun, bringing tons of wild and chaotic trouble! Can Baby Shark bravely solve the puzzles, save the day, and protect his friends and town? Dive into a thrilling career adventure full of excitement. Ready, set, let's go!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27750-29798/56832761-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261220080200 +0000" stop="20261220092300 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Sing-Along Movie 2</title>
-    <sub-title lang="en">Wonderstar Concert</sub-title>
-    <desc lang="en">Pinkfong and Hogi decide to hold a wonderful concert with Wonderville friends, showcasing each of their favorite songs! However, while preparing for the tour, Team Wonderstar begins arguing as they are getting tired from practicing due to differences in opinions while preparing the stage… Will Pinkfong and Hogi be able to overcome various conflicts and difficulties to deliver the perfect show?</desc>
-    <date>2022</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/16014-18062/32796872-default_v1.jpeg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220092300 +0000" stop="20261220095700 +0000" channel="Baby Shark TV">
-    <title lang="en">Sing along with Pinkfong and Hogi</title>
-    <desc lang="en">Come sing along with adorable Pinkfong and Hogi!</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/5270-7318/10794755-default_v1.jpg" />
-    <episode-num system="onscreen">S2 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220095700 +0000" stop="20261220101800 +0000" channel="Baby Shark TV">
-    <title lang="en">Baby Shark Fire and Rescue Play</title>
-    <desc lang="en">Baby Shark Fire Rescue Team, Go! Brave Baby Shark rushes to help friends in danger—anytime, anywhere! Join exciting rescue missions and become a hero firefighter!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27725-29773/56782394-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E3</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220101800 +0000" stop="20261220104100 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong and Ninimo Songs</title>
-    <desc lang="en">Join Pinkfong and Ninimo on a colorful, exciting adventure in the world of play! From rainbow color games to lively hide-and-seek and even mysterious adventures— what fun activities will be waiting for us this time? With Pinkfong and Ninimo, the joy and excitement are doubled!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27730-29778/56791789-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220104100 +0000" stop="20261220105900 +0000" channel="Baby Shark TV">
-    <title lang="en">Super Safeguard Sammy</title>
-    <desc lang="en">Help me, Sammy!' Our hero Sammy is here to rescue friends in need! Explore safety tips through lively rhymes and engaging games. Let’s get started!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27714-29762/56760039-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220105900 +0000" stop="20261220112200 +0000" channel="Baby Shark TV">
-    <title lang="en">Bebefinn</title>
-    <desc lang="en">Baby Finn Learns Something New Everyday with the Funn Family! Here comes another beautiful precious day of Finn, a Baby Shark lover just as our children, and his Family. Enjoy the daily life of the Bebefinn Family filled with joyful songs.</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/6556-8604/13428156-default_v1.jpg" />
-    <episode-num system="onscreen">S4 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220112200 +0000" stop="20261220114300 +0000" channel="Baby Shark TV">
-    <title lang="en">Hide 'n Seek with Shark Family</title>
-    <desc lang="en">Oh? Where did Baby Shark and Shark Family go? Help Pinkfong to find all the Shark Family!</desc>
-    <date>2026</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2680-4728/5489363-default_v1.jpg" />
-    <episode-num system="onscreen">S6 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220114300 +0000" stop="20261220120400 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Super Rescue Team</title>
-    <desc lang="en">Hoi Poi Pinkfong! Pinkfong joins the Super Rescue Team! Join Pinkfong and the Super Rescue Team to solve all the cases happening in the city and learn essential safety tips along the way.</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/13218-15266/27072506-default_v3.jpg" />
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220120400 +0000" stop="20261220122500 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Super Rescue Team</title>
-    <desc lang="en">Hoi Poi Pinkfong! Pinkfong joins the Super Rescue Team! Join Pinkfong and the Super Rescue Team to solve all the cases happening in the city and learn essential safety tips along the way.</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/13218-15266/27072506-default_v3.jpg" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220122500 +0000" stop="20261220131600 +0000" channel="Baby Shark TV">
-    <title lang="en">Sing along with Pinkfong and Hogi</title>
-    <desc lang="en">Come sing along with adorable Pinkfong and Hogi!</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/5270-7318/10794755-default_v1.jpg" />
-    <episode-num system="onscreen">S3 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220131600 +0000" stop="20261220140200 +0000" channel="Baby Shark TV">
-    <title lang="en">Ambulance Rescue Special</title>
-    <desc lang="en">We Are The Pinkfong's Super Rescue Team! We solve all the problems in the town!</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/19166-21214/39251976-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220140200 +0000" stop="20261220142300 +0000" channel="Baby Shark TV">
-    <title lang="en">Baby Shark Hospital Play</title>
-    <desc lang="en">Welcome to Baby Shark Hospital, where Dr. Baby Shark will take care of you!</desc>
-    <date>2024</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/13218-15266/27072508-default_v1.jpg" />
-    <episode-num system="onscreen">S2 E5</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220142300 +0000" stop="20261220144300 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Super Rescue Team</title>
-    <desc lang="en">Hoi Poi Pinkfong! Pinkfong joins the Super Rescue Team! Join Pinkfong and the Super Rescue Team to solve all the cases happening in the city and learn essential safety tips along the way.</desc>
-    <date>2024</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/13218-15266/27072506-default_v3.jpg" />
-    <episode-num system="onscreen">S2 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220144300 +0000" stop="20261220150400 +0000" channel="Baby Shark TV">
-    <title lang="en">Hide 'n Seek with Shark Family</title>
-    <desc lang="en">Oh no~! Shark Family is missing! Baby Shark is off on a singing adventure to find them — but he needs your help! Come on, friends! Let’s sing along and help Baby Shark bring the family back!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2680-4728/5489363-default_v1.jpg" />
-    <episode-num system="onscreen">S5 E3</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220150400 +0000" stop="20261220153800 +0000" channel="Baby Shark TV">
-    <title lang="en">Baby Shark is Trick-or-Treating</title>
-    <desc lang="en">Halloween is almost here! You're watching "Baby Shark Brooklyn is Trick-or-Treating! ", a super catchy Halloween songs presented by Baby Shark Official!</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/3430-5478/7026634-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220153800 +0000" stop="20261220160000 +0000" channel="Baby Shark TV">
-    <title lang="en">Learn Colors with Hogi</title>
-    <desc lang="en">Learn Colors with Hogi.</desc>
-    <date>2023</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/3683-5731/7543363-default_v2.jpg" />
-    <episode-num system="onscreen">S1 E5</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220164900 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Songs for Children</title>
-    <sub-title lang="en">Happy Easter with Baby Shark</sub-title>
-    <desc lang="en">Have fun with Baby Shark and the Shark Family!</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
-    <episode-num system="onscreen">S1 E33</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220164900 +0000" stop="20261220184700 +0000" channel="Baby Shark TV">
-    <title lang="en">Spooky Shadow Monsters</title>
-    <desc lang="en">HAPPY HALLOWEEN! Let's sing and dance with Baby Shark!</desc>
-    <date>2025</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://cdn88-accio.its-newid.net/asset/009f347c20e85e2b205e37bf07b9b057501d2a68/img/thumbnail/1918acc6/1920x1080.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220184700 +0000" stop="20261220192100 +0000" channel="Baby Shark TV">
-    <title lang="en">Learn Names with Hogi</title>
-    <desc lang="en">What is your name? Learn names of fruits, vegetables and animal friends!</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2498-4546/5117268-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220192100 +0000" stop="20261220194900 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Storytime Theater</title>
-    <desc lang="en">Come join us now and let's explore together the deep deep ocean.</desc>
-    <date>2021</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2186-4234/Pinkfong-Storytime-Theater-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E7</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220194900 +0000" stop="20261220201200 +0000" channel="Baby Shark TV">
-    <title lang="en">Halloween Costume Party</title>
-    <desc lang="en">The Halloween Costume Party is here! Meet the friends dressed as pirates, cowboys, ballerinas and more!</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27705-29753/56740300-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220201200 +0000" stop="20261220205400 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Musical Songs and Stories</title>
-    <sub-title lang="en">Pinkfong Nursery Rhymes and Stories</sub-title>
-    <desc lang="en">Fun and educational songs and stories loved by babies and parents all around the world.</desc>
-    <date>2016</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1688-3736/Pinkfong-Musical-Songs-and-Stories-default_v2.jpg" />
-    <episode-num system="onscreen">S1 E3</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220205400 +0000" stop="20261220211400 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong Songs for Children</title>
-    <sub-title lang="en">Everyday Items Songs</sub-title>
-    <desc lang="en">Shall we learn how to apply and use life tools safely with Pinkfong? Fashionable pencil master, marching mask, elegant ballet teacher, reliable medicine ranger, stylish scissors butler, and even cute spoons and forks! With tools friends, anyone can learn in a fun and easy way!</desc>
-    <date>2022</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
-    <episode-num system="onscreen">S1 E36</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220211400 +0000" stop="20261220213500 +0000" channel="Baby Shark TV">
-    <title lang="en">Let’s Cook with Baby Shark</title>
-    <desc lang="en">Cooking fun with Baby Shark Brooklyn Have fun cooking and happy snack time!</desc>
-    <date>2023</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/20474-22522/41932412-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220213500 +0000" stop="20261220220100 +0000" channel="Baby Shark TV">
-    <title lang="en">Learn Shapes with Squid &amp; Baby Shark</title>
-    <desc lang="en">Learning and drawing shapes become easy with Pinkfong Shape Songs.</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/17152-19200/35127675-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220220100 +0000" stop="20261220230700 +0000" channel="Baby Shark TV">
-    <title lang="en">Pinkfong and Hogi Dance Dance</title>
-    <desc lang="en">3D Pinkfong and Hogi loves to sing and dance with best kids' songs.</desc>
-    <date>2018</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1409-3457/Pinkfong-and-Hogi-Dance-Dance-default_v2.png" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
-  <programme start="20261220230700 +0000" stop="20261221000000 +0000" channel="Baby Shark TV">
-    <title lang="en">Christmas Sharks</title>
-    <desc lang="en">Merry Christmas from Baby Shark to you!</desc>
-    <date>2020</date>
-    <category lang="en">Kids + Family</category>
-    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4199-6247/8600599-default_v1.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-Y</value>
-    </rating>
-  </programme>
   <programme start="20261221000000 +0000" stop="20261221005600 +0000" channel="Baby Shark TV">
     <title lang="en">Pinkfong Children's Fairy Tales</title>
     <desc lang="en">A compilation of children's classic fairy tales.</desc>
@@ -8011,6 +7499,18 @@
       <value>TV-Y</value>
     </rating>
   </programme>
+  <programme start="20261223210000 +0000" stop="20261223212700 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Dance and More</title>
+    <sub-title lang="en">Pinkfong ABC Dance</sub-title>
+    <desc lang="en">Every alphabet makes different sounds. Kids will easily be friends with ABCs with a fun alphabet dance along series.</desc>
+    <date>2017</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1689-3737/Pinkfong-Dance-and-More-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
   <programme start="20261223212700 +0000" stop="20261223220200 +0000" channel="Baby Shark TV">
     <title lang="en">Pinkfong Songs for Children</title>
     <sub-title lang="en">Santa Comes Down Chimneys</sub-title>
@@ -8054,6 +7554,500 @@
     <category lang="en">Kids + Family</category>
     <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
     <episode-num system="onscreen">S1 E27</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224003400 +0000" channel="Baby Shark TV">
+    <title lang="en">Happy Happy Christmas</title>
+    <desc lang="en">Come join Baby Shark and Shark Family for fun Christmas Caroling!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4199-6247/8600603-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224003400 +0000" stop="20261224005500 +0000" channel="Baby Shark TV">
+    <title lang="en">Happy Birthday to 100 Friends</title>
+    <desc lang="en">It’s birthday time! All birthday friends, gather around! Bebefinn, Bora, and Brody are here to celebrate each and every one of you!</desc>
+    <date>2025</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27737-29785/56807229-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224005500 +0000" stop="20261224013000 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Baby Shark vs Gingerbread Man</sub-title>
+    <desc lang="en">Oh no! Gingerbread Man escaped from the oven! Will you help Baby Shark and friends to catch the naughty Gingerbread Man?</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E28</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224015100 +0000" channel="Baby Shark TV">
+    <title lang="en">Hide 'n Seek with Shark Family</title>
+    <desc lang="en">Oh? Where did Baby Shark and Shark Family go? Help Pinkfong to find all the Shark Family!</desc>
+    <date>2026</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2680-4728/5489363-default_v1.jpg" />
+    <episode-num system="onscreen">S6 E1</episode-num>
+    <rating system="US">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261224015100 +0000" stop="20261224030100 +0000" channel="Baby Shark TV">
+    <title lang="en">Happy Sharkmas</title>
+    <desc lang="en">Christmas is coming! You're watching "Happy Sharkmas", a super fun and educational compilation of songs from Baby Shark! Let's get ready for the biggest season of the year!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/12091-14139/24763223-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224030100 +0000" stop="20261224032000 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Car Mechanic</title>
+    <desc lang="en">Welcome to the Pinkfong Repair Shop. Feel free to drop by!</desc>
+    <date>2024</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/21836-23884/44721156-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224032000 +0000" stop="20261224034200 +0000" channel="Baby Shark TV">
+    <title lang="en">Sing Along with Hogi Christmas</title>
+    <desc lang="en">Let's Sing Along with Christmas Carols and Presents!</desc>
+    <date>2021</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/12091-14139/24763224-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224034200 +0000" stop="20261224042800 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Dinosaur Musical Stories</title>
+    <desc lang="en">ROAR! Sing and stomp with Pinkfong's Dinosaur Musical.</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1426-3474/Pinkfong-Dinosaur-Musical-Stories-default_v2.png" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224042800 +0000" stop="20261224045900 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Baby Shark and Pinkfong Christmas</sub-title>
+    <desc lang="en">Celebrate the season of joy with Baby Shark and Pinkfong!</desc>
+    <date>2015</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224045900 +0000" stop="20261224052400 +0000" channel="Baby Shark TV">
+    <title lang="en">Baby Shark’s Sizzling Summer!</title>
+    <desc lang="en">It's Summer! Spot the differences with Shark Family in their fin-tastic summer costumes! Enjoy Baby Shark in Summer Time in this new version!</desc>
+    <date>2023</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27752-29800/56838037-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261224052400 +0000" stop="20261224054200 +0000" channel="Baby Shark TV">
+    <title lang="en">Colors Christmas</title>
+    <desc lang="en">Tis the jolly season of the year! Enjoy Kids' favorite Christmas Sing Along &amp; Learn Colors Series from Hogi's Channel! Let's learn colors with Pinkfong and Hogi!</desc>
+    <date>2021</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/12091-14139/24763225-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224054200 +0000" stop="20261224060100 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Car Town</title>
+    <desc lang="en">Let's learn about various cars and vehicles. With PINKFONG Car Town.</desc>
+    <date>2021</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4886-6934/10006776-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224060100 +0000" stop="20261224063000 +0000" channel="Baby Shark TV">
+    <title lang="en">Christmas Good Morning Song</title>
+    <desc lang="en">Wake up, wake up—it's Christmas morning! Take a big yawn, stretch out wide, and let's open all the magical gifts Santa brought us! Rise and shine everybody! Christmas is finally here!</desc>
+    <date>2026</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27758-29806/56849918-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224063000 +0000" stop="20261224065300 +0000" channel="Baby Shark TV">
+    <title lang="en">Fun with Phonics</title>
+    <desc lang="en">Mommy! Daddy! How do you say this? It's time to let your children to read the words by themselves. Phonics song by Pinkfong will make your children to say new words by themselves! Pinkfong brings "Fun with Phonics" to you!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/21836-23884/44721157-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224065300 +0000" stop="20261224073600 +0000" channel="Baby Shark TV">
+    <title lang="en">Baby Shark's Christmas Stories</title>
+    <desc lang="en">Merry Christmas! Let’s celebrate the holiday with some festive Christmas stories!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/12091-14139/24763226-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224073600 +0000" stop="20261224082700 +0000" channel="Baby Shark TV">
+    <title lang="en">Learn ABC with Pinkfong</title>
+    <desc lang="en">School bus, Bulldozer, Crane Plane, Jeep, Dump Truck Race car, Fire Truck, Air balloon Helicopter, etc.</desc>
+    <date>2021</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/2498-4546/Learn-ABC-with-Pinkfong-default_v1.jpg" />
+    <episode-num system="onscreen">S3 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224082700 +0000" stop="20261224093300 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Junglebell</sub-title>
+    <desc lang="en">Merry Jungle Christmas from Pinkfong to you!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E39</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224093300 +0000" stop="20261224101000 +0000" channel="Baby Shark TV">
+    <title lang="en">Catch the Thief Shark Family</title>
+    <sub-title lang="en">Catch the Thief Shark Family!</sub-title>
+    <desc lang="en">Code Red! Code Red! The Thief Shark family has escaped from jail! Join Police Baby Shark on a thrilling chase to catch the naughty sharks hiding all over town. Suit up, Officer! It’s time for an arrest!</desc>
+    <date>2024</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27748-29796/56828130-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261224101000 +0000" stop="20261224103900 +0000" channel="Baby Shark TV">
+    <title lang="en">Christmas Coloring</title>
+    <desc lang="en">Kids' all-time-favorite Learn Colors series are all geared up for the happy Christmas Season!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4199-6247/8600597-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224103900 +0000" stop="20261224110900 +0000" channel="Baby Shark TV">
+    <title lang="en">Hide 'n Seek with Shark Family 4</title>
+    <desc lang="en">Oh? Where did Baby Shark and Shark Family go? Help Pinkfong to find all the Shark Family!</desc>
+    <date>2024</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/22501-24549/46083954-default_v1.jpg" />
+    <episode-num system="onscreen">S4 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224110900 +0000" stop="20261224113600 +0000" channel="Baby Shark TV">
+    <title lang="en">Baby Shark's Christmas Stories</title>
+    <desc lang="en">A Christmas story with Baby Shark and friends. Ready to join their magical adventure?</desc>
+    <date>2023</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/12091-14139/24763226-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224113600 +0000" stop="20261224120000 +0000" channel="Baby Shark TV">
+    <title lang="en">Baby Shark Brooklyn</title>
+    <desc lang="en">Baby Shark Brooklyn's adventure under the sea! 5. A Race to the Finish 6. The Case of the Ghost on 94th.</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1421-3469/Baby-Shark-Brooklyn-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224121800 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong&amp;Hogi's Christmas Stories</title>
+    <desc lang="en">Merry Christmas! Let’s celebrate the holiday with some festive Christmas stories!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4199-6247/8600598-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224121800 +0000" stop="20261224123500 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Pinkfong Play Songs</sub-title>
+    <desc lang="en">Let's sing and dance together with Pinkfong, Hogi and Friends!</desc>
+    <date>2021</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224123500 +0000" stop="20261224130600 +0000" channel="Baby Shark TV">
+    <title lang="en">Baby Shark Word Songs</title>
+    <desc lang="en">Explore the world with our adorable friend Pinkfong as we sing, play and learn everyday words and phrases!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/12091-14139/24763227-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224130600 +0000" stop="20261224132600 +0000" channel="Baby Shark TV">
+    <title lang="en">Bebefinn</title>
+    <desc lang="en">Baby Finn Learns Something New Everyday with the Funn Family! Here comes another beautiful precious day of Finn, a Baby Shark lover just as our children, and his Family. Enjoy the daily life of the Bebefinn Family filled with joyful songs.</desc>
+    <date>2024</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/6556-8604/13428156-default_v1.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224132600 +0000" stop="20261224135900 +0000" channel="Baby Shark TV">
+    <title lang="en">Reading Stories with Pinkfong</title>
+    <sub-title lang="en">Pinkfong Christmas Story</sub-title>
+    <desc lang="en">Merry Christmas! Let’s celebrate the holiday with some festive Christmas stories.</desc>
+    <date>2015</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1688-3736/Reading-Stories-with-Pinkfong-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224135900 +0000" stop="20261224142500 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Wonderstar</title>
+    <desc lang="en">Quick delivery! Jordi's ice cream cart got stuck in mud. Help Jordi get the cheese ice cream in time before it melts. Let's go Wonderstars!   Rachel sings Wonderville's super popular song 'Yum Yum Pie' and the friends shout for the encore! But nobody wants to hear the songs that Rachel wrote. Wonderstar suggests a concert with Rachel's amazing songs! Will they succeed?</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/5304-7352/10864085-default_v3.jpg" />
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224142500 +0000" stop="20261224145900 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Santa Comes Down Chimneys</sub-title>
+    <desc lang="en">Sssh! I think Santa's about to come down the chimney!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E26</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224145900 +0000" stop="20261224152200 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong and Ninimo Songs</title>
+    <desc lang="en">Join Pinkfong and Ninimo on a colorful, exciting adventure in the world of play! From rainbow color games to lively hide-and-seek and even mysterious adventures— what fun activities will be waiting for us this time? With Pinkfong and Ninimo, the joy and excitement are doubled!</desc>
+    <date>2025</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27730-29778/56791789-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224152200 +0000" stop="20261224155800 +0000" channel="Baby Shark TV">
+    <title lang="en">Sing along with Pinkfong and Hogi</title>
+    <sub-title lang="en">Sing along with Pinkfong and Hogi 5</sub-title>
+    <desc lang="en">Come sing along with adorable Pinkfong and Hogi!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/5270-7318/10794755-default_v1.jpg" />
+    <episode-num system="onscreen">S5 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224155800 +0000" stop="20261224162000 +0000" channel="Baby Shark TV">
+    <title lang="en">Bebefinn Dance Time</title>
+    <desc lang="en">Have fun dancing and singing with Bebefinn! It's dance time with mom and dad, or with siblings!</desc>
+    <date>2024</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27710-29758/56750349-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224162000 +0000" stop="20261224164400 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Baby Shark's Christmas Carol</sub-title>
+    <desc lang="en">Merry Jungle Christmas from Pinkfong to you! You're watching 'Baby Shark and the Snowman's Carol', a beautiful and fun Christmas song presented by Pinkfong!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E25</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224164400 +0000" stop="20261224171700 +0000" channel="Baby Shark TV">
+    <title lang="en">Farm Animals Songs</title>
+    <desc lang="en">We invite you to Pinkfong Farm full of farm animals! From a fun color game to a number game! Everything is double the fun with farm animals!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/7263-9311/14874952-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224171700 +0000" stop="20261224174800 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Songs for Children</title>
+    <sub-title lang="en">Baby Shark and the Snowman's Carol</sub-title>
+    <desc lang="en">Doo Doo Doo Doo Doo Doo! Happy holidays and Baby Shark wish you a Merry Christmas!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1687-3735/Pinkfong-Songs-for-Children-default_v2.jpg" />
+    <episode-num system="onscreen">S1 E29</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224174800 +0000" stop="20261224185500 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong and Hogi Dance Dance</title>
+    <desc lang="en">3D Pinkfong and Hogi loves to sing and dance with best kids' songs.</desc>
+    <date>2018</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/1409-3457/Pinkfong-and-Hogi-Dance-Dance-default_v2.png" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224185500 +0000" stop="20261224192700 +0000" channel="Baby Shark TV">
+    <title lang="en">Achoo! Santa Caught a Cold!</title>
+    <desc lang="en">It’s a snowy Christmas Day, with fluffy white snow falling all around! Oh no—achoo! Santa caught a cold from the chilly winter wind. Thump! Oopsie! A little kid took a tumble while skiing and hurt their knee. Crash! A reindeer was rushing to deliver presents and broke an antler! Don’t worry! Even on Christmas, Doctor Baby Shark is here to patch up all our hurt friends—snip, wrap, all better!</desc>
+    <date>2025</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27758-29806/56849919-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224195600 +0000" stop="20261224203100 +0000" channel="Baby Shark TV">
+    <title lang="en">Happy Happy Christmas</title>
+    <desc lang="en">Come join Baby Shark and Shark Family for fun Christmas Caroling!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4199-6247/8600603-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224203100 +0000" stop="20261224211700 +0000" channel="Baby Shark TV">
+    <title lang="en">Dance Adventure</title>
+    <desc lang="en">Arrr-! Are you ready for a fun adventure? Come and let's sing and dance together! Arrr-!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/6556-8604/13428157-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224211700 +0000" stop="20261224220900 +0000" channel="Baby Shark TV">
+    <title lang="en">Christmas Sharks</title>
+    <desc lang="en">Merry Christmas from Baby Shark to you!</desc>
+    <date>2020</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/4199-6247/8600599-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224220900 +0000" stop="20261224224000 +0000" channel="Baby Shark TV">
+    <title lang="en">Shark Family Goes to Baby Shark Hospital</title>
+    <desc lang="en">If you’re sick, we’ll make you strong again! This is the Baby Shark hospital! Pinkfong, Mommy Shark and Daddy Shark came to the hospital! Let's treat them with Dr. Baby Shark and Nurse William!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/23599-25647/48331670-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224224000 +0000" stop="20261224230100 +0000" channel="Baby Shark TV">
+    <title lang="en">Pinkfong Christmas Fun</title>
+    <desc lang="en">Christmas is almost here! But oh no! Santa is missing, and his sleigh is broken! Pinkfong, Ninimo, and their Christmas friends are ready to jump into action. Can they find Santa and get his broken sleigh ready in time? Let's join the rescue and save Christmas!</desc>
+    <date>2026</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27758-29806/56849917-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224230100 +0000" stop="20261224232400 +0000" channel="Baby Shark TV">
+    <title lang="en">The Cat Song</title>
+    <desc lang="en">Get ready for a wild, wacky, and paws-itively fun day with adorable playful kittens! Nothing can stop our furry little crew—meow!</desc>
+    <date>2022</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/27757-29805/56846988-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-Y</value>
+    </rating>
+  </programme>
+  <programme start="20261224232400 +0000" stop="20261225000000 +0000" channel="Baby Shark TV">
+    <title lang="en">Bebefinn Dino finger</title>
+    <desc lang="en">Wow! There's Tyrannosaurus Rex coming out of TV!</desc>
+    <date>2024</date>
+    <category lang="en">Kids + Family</category>
+    <icon src="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::shows/24276-26324/49718264-default_v1.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-Y</value>
     </rating>
